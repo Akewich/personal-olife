@@ -1,0 +1,26 @@
+.content {
+  z-index: 20;
+  max-width: calc(100vw - 1rem);
+  max-height: var(--radix-popover-content-available-height);
+  overflow: auto;
+  padding: 0.65rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 0.85rem;
+  box-shadow: 0 8px 24px #15235722;
+}
+.content :global(.rdp-root) {
+  --rdp-accent-color: var(--accent);
+  --rdp-accent-background-color: var(--soft);
+  --rdp-day-width: clamp(32px, 10.6vw, 44px);
+  --rdp-day_button-width: var(--rdp-day-width);
+  --rdp-day_button-border-radius: 0.5rem;
+}
+.content :global(.rdp-day_button) { padding: 0; }
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 0.65rem;
+}
