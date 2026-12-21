@@ -1,0 +1,7 @@
+allowBuilds:
+  sharp: false
+strictDepBuilds: true
+packages:
+  - apps/web
+
+enableGlobalVirtualStore: false

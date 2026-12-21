@@ -1,0 +1,16 @@
+{
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "name": "personal-olife",
+  "packageManager": "pnpm@12.3.4",
+  "scripts": {
+    "dev": "pnpm --filter @personal-olife/web dev",
+    "dev:api": "uv run --project apps/api python apps/api/manage.py runserver 127.0.0.1:8000 --insecure",
+    "build": "pnpm --filter @personal-olife/web build",
+    "start": "pnpm --filter @personal-olife/web start",
+    "check": "pnpm --filter @personal-olife/web check"
+  }
+}
