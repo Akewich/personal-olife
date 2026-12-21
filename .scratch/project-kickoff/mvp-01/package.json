@@ -1,0 +1,16 @@
+{
+  "name": "personal-olife-mvp-01",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prestart": "esbuild model.js --bundle --format=esm --platform=browser --outfile=build/model.js",
+    "start": "node serve.mjs",
+    "model:download": "node download-model.mjs"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "3.8.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1"
+  }
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#164e43">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <title>personal-olife · ทดสอบออฟไลน์</title>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="label">personal-olife / MVP-01</p>
+      <h1>ทดลองใช้งานออฟไลน์</h1>
+      <p id="connection" role="status">กำลังตรวจการเชื่อมต่อ</p>
+    </header>
+    <section aria-labelledby="storage-heading">
+      <h2 id="storage-heading">บันทึกงานตัวอย่าง</h2>
+      <form id="task-form">
+        <label for="task">ชื่องาน</label>
+        <div class="actions">
+          <input id="task" name="task" required maxlength="100" autocomplete="off">
+          <button>บันทึก</button>
+          <button type="button" id="cancel" hidden>ยกเลิก</button>
+        </div>
+      </form>
+      <p id="storage-status" role="status">กำลังเปิดข้อมูลบนเครื่อง</p>
+      <ul id="tasks"></ul>
+    </section>
+    <section aria-labelledby="ai-heading">
+      <h2 id="ai-heading">AI สรุปสัปดาห์บนเครื่อง</h2>
+      <label for="week">ข้อมูลที่ใช้ทดสอบ</label>
+      <select id="week">
+        <option value="regular">สัปดาห์ที่มีข้อมูล</option>
+        <option value="partial">สัปดาห์ที่ขาดข้อมูลบางหมวด</option>
+        <option value="empty">สัปดาห์ว่าง</option>
+      </select>
+      <div class="actions model-actions">
+        <button id="install" type="button" disabled>เตรียมโมเดล</button>
+        <button id="summarize" type="button" disabled>สร้างสรุป</button>
+      </div>
+      <p id="model-status" role="status">กำลังตรวจความพร้อมของแอป</p>
+      <output id="summary" for="week"></output>
+    </section>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
