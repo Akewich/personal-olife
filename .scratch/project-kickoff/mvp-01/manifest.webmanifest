@@ -1,0 +1,9 @@
+{
+  "name": "personal-olife MVP-01",
+  "short_name": "olife MVP-01",
+  "lang": "th",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f0f5f1",
+  "theme_color": "#164e43"
+}

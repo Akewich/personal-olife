@@ -1,0 +1,19 @@
+:root { color-scheme: light; font-family: system-ui, sans-serif; color: #173930; background: #f0f5f1; }
+body { margin: 0; }
+main { max-width: 42rem; margin: auto; padding: clamp(1rem, 5vw, 3rem); }
+header { margin-bottom: 2rem; }
+.label { font-size: .9rem; font-weight: 700; color: #326151; }
+h1 { font-size: clamp(1.8rem, 5vw, 2.7rem); margin: .3rem 0; }
+section { background: #fff; padding: clamp(1rem, 4vw, 1.5rem); border: 1px solid #cbdcd2; border-radius: 1rem; margin-bottom: 1rem; }
+h2 { margin-top: 0; font-size: 1.2rem; }
+label { display: block; margin-bottom: .4rem; }
+input, select, button { font: inherit; border-radius: .45rem; padding: .5rem .65rem; }
+input, select { border: 1px solid #769488; color: inherit; background: #fff; }
+input { flex: 1; min-width: 8rem; }
+button { border: 1px solid #164e43; background: #164e43; color: #fff; cursor: pointer; }
+button:disabled { opacity: .55; cursor: default; }
+.actions { display: flex; gap: .5rem; flex-wrap: wrap; }
+.model-actions { margin-top: 1rem; }
+li { margin: .5rem 0; overflow-wrap: anywhere; }
+li button { margin-inline-start: .35rem; }
+output { display: block; white-space: pre-wrap; overflow-wrap: anywhere; }
